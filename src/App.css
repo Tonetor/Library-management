@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+select,::picker(select){ 
+        appearance: base-select;
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        color: #000;
+        border-radius: 5px;
+        background-color: white;
+        cursor: pointer;
+       
+    }
